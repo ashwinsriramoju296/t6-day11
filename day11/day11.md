@@ -1,10 +1,10 @@
-# Day 11 — The Sovereign Grid (Hour 10, Season One: The Silent Handover)
+# Day 11 - The Sovereign Grid (Hour 10, Season One: The Silent Handover)
 
 Three pieces: EP031, EP032, EP033. Buyer focus: ultra-rich Gulf clients and EU industrial and aviation tier. All creative output uses faceless AI avatars only. Skills used: li-post, li-human, canvas-design.
 
 ---
 
-## EP031 — The Watch That Kept Its Time
+## EP031 - The Watch That Kept Its Time
 
 Primary industry: Luxury Watchmaking. Fused: Horology, Precision Mechanics. World: Monaco (The Harbor Crown). Buyer: luxury watch dealers and service centres in Monaco. Pricing: EUR 1,200 per verification batch.
 
@@ -52,7 +52,7 @@ Source: Federation of the Swiss Watch Industry (FH), Swiss watch exports 2025, C
 
 ---
 
-## EP032 — The Jet That Kept Its Slot
+## EP032 - The Jet That Kept Its Slot
 
 Primary industry: Private Aviation Charter. Fused: Business Aviation Services, Charter Operations. World: Kuwait (The Flare). Buyer: charter jet operators and flight departments in Kuwait. Pricing: KWD 1,400 per slot review per month.
 
@@ -100,7 +100,7 @@ Source: Dataintelo, on-demand private jet charter market, 2025, USD 16.7 billion
 
 ---
 
-## EP033 — The Line That Kept Its Pace (video spec)
+## EP033 - The Line That Kept Its Pace (video spec)
 
 Primary industry: Industrial Automation / Robotics. Fused: Industrial Robotics, Smart Manufacturing. World: EU (The Ledger). Buyer: EU manufacturers and plant operators. Pricing: EUR 1,600 per line per month.
 
@@ -157,11 +157,11 @@ Source: International Federation of Robotics (IFR), World Robotics 2026, 603,307
 
 ## FDC coverage map
 
-FDC 110 (Universe Bible) — core piece of EP031. FDC 112 (Cross-Platform) — core piece of EP032. FDC 113 (Character System) — core piece of EP033.
+FDC 110 (Universe Bible) - core piece of EP031. FDC 112 (Cross-Platform) - core piece of EP032. FDC 113 (Character System) - core piece of EP033.
 
 ## FAIL log
 
-YouTube upload — FAIL — needs a rendered video file; no video rendered this day. Discord lore send — FAIL — tools are read-only. LinkedIn image attach — FAIL (HTTP 403 on Apollo files API) — LinkedIn posts are text only, no image. Reddit — FAIL — refused as untrusted. Not retried.
+YouTube upload - FAIL - needs a rendered video file; no video rendered this day. Discord lore send - FAIL - tools are read-only. LinkedIn image attach - FAIL (HTTP 403 on Apollo files API) - LinkedIn posts are text only, no image. Reddit - FAIL - refused as untrusted. Not retried.
 
 ## Apps touched
 
